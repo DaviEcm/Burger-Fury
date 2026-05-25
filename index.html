@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Smash Fury Burgers - O hambúrguer mais insano da cidade. Fast food premium com sabor que explode na primeira mordida.">
+    <title>Smash Fury Burgers | O Sabor que Explode</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<base target="_blank">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader-content">
+            <div class="burger-loader">
+                <div class="bun-top"></div>
+                <div class="lettuce"></div>
+                <div class="patty"></div>
+                <div class="cheese"></div>
+                <div class="bun-bottom"></div>
+            </div>
+            <h2 class="loader-text">Smash Fury</h2>
+            <p class="loader-sub">Preparando seu pedido...</p>
+        </div>
+    </div>
+
+    <!-- Botão Voltar ao Topo -->
+    <button id="back-to-top" class="back-to-top" aria-label="Voltar ao topo">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Header Fixo -->
+    <header id="header" class="header">
+        <div class="container header-container">
+            <a href="#inicio" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-fire"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-main">Smash Fury</span>
+                    <span class="logo-sub">Burgers</span>
+                </div>
+            </a>
+
+            <nav class="nav-desktop">
+                <ul class="nav-menu">
+                    <li><a href="#inicio" class="nav-link active">Início</a></li>
+                    <li><a href="#cardapio" class="nav-link">Cardápio</a></li>
+                    <li><a href="#promocoes" class="nav-link">Promoções</a></li>
+                    <li><a href="#delivery" class="nav-link">Delivery</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#cardapio" class="btn btn-primary btn-header">Peça Agora</a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menu Mobile -->
+        <div class="mobile-menu" id="mobile-menu">
+            <ul class="mobile-nav-menu">
+                <li><a href="#inicio" class="mobile-nav-link">Início</a></li>
+                <li><a href="#cardapio" class="mobile-nav-link">Cardápio</a></li>
+                <li><a href="#promocoes" class="mobile-nav-link">Promoções</a></li>
+                <li><a href="#delivery" class="mobile-nav-link">Delivery</a></li>
+                <li><a href="#sobre" class="mobile-nav-link">Sobre</a></li>
+                <li><a href="#contato" class="mobile-nav-link">Contato</a></li>
+                <li><a href="#cardapio" class="btn btn-primary btn-mobile">Peça Agora</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i>
+                    <span>Mais Vendido da Cidade</span>
+                </div>
+                <h1 class="hero-title">
+                    O Hambúrguer<br>
+                    <span class="highlight">Mais Insano</span><br>
+                    da Cidade
+                </h1>
+                <p class="hero-subtitle">
+                    Carne smash 100% angus, queijo derretido na chapa e um pão brioche macio que desmancha na boca. 
+                    O sabor que explode na primeira mordida.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#cardapio" class="btn btn-primary btn-hero">
+                        <i class="fas fa-utensils"></i>
+                        Ver Cardápio
+                    </a>
+                    <a href="#promocoes" class="btn btn-outline btn-hero">
+                        <i class="fas fa-percent"></i>
+                        Ver Promoções
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">15K+</span>
+                        <span class="stat-label">Clientes Felizes</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">4.9</span>
+                        <span class="stat-label">Avaliação Média</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">25min</span>
+                        <span class="stat-label">Entrega Média</span>
+                    </div>
+                </div>
+            </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#cardapio" class="scroll-indicator">
+                <span>Role para baixo</span>
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Seção Cardápio -->
+    <section id="cardapio" class="cardapio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nosso Cardápio</span>
+                <h2 class="section-title">Escolha sua <span class="highlight">Furia</span></h2>
+                <p class="section-desc">Cada hambúrguer é preparado na hora com ingredientes frescos e selecionados. Sabor inesquecível em cada mordida.</p>
+            </div>
+
+            <div class="cardapio-grid">
+                <!-- Produto 1: Smash Bacon -->
+                <div class="produto-card">
+                    <div class="produto-badge">Mais Vendido</div>
+                    <div class="produto-image">
+                        <img src="5_2_665_Smash_Burger_Royalty_Free_Images.png" alt="Smash Bacon">
+                    </div>
+                    <div class="produto-info">
+                        <h3 class="produto-nome">Smash Bacon</h3>
+                        <p class="produto-desc">Carne smash 150g, bacon crocante em dobro, queijo cheddar derretido, cebola caramelizada e molho especial Fury.</p>
+                        <div class="produto-footer">
+                            <span class="produto-preco">R$32,90</span>
+                            <button class="btn btn-card">
+                                <i class="fas fa-shopping-bag"></i>
+                                Adicionar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 2: Double Fury -->
+                <div class="produto-card">
+                    <div class="produto-badge">Novo</div>
+                    <div class="produto-image">
+                        <img src="7_17_647_Double_Cheeseburger_Royalty.png" alt="Double Fury">
+                    </div>
+                    <div class="produto-info">
+                        <h3 class="produto-nome">Double Fury</h3>
+                        <p class="produto-desc">Duas carnes smash de 120g cada, duplo queijo cheddar, picles artesanais, alface crisp e molho de pimenta defumada.</p>
+                        <div class="produto-footer">
+                            <span class="produto-preco">R$38,90</span>
+                            <button class="btn btn-card">
+                                <i class="fas fa-shopping-bag"></i>
+                                Adicionar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 3: Chicken Supreme -->
+                <div class="produto-card">
+                    <div class="produto-image">
+                        <img src="9_Next_level_chicken_burgers.png" alt="Chicken Supreme">
+                    </div>
+                    <div class="produto-info">
+                        <h3 class="produto-nome">Chicken Supreme</h3>
+                        <p class="produto-desc">Filé de frango empanado crocante, queijo suíço, tomate fresco, alface e maionese trufada caseira no pão brioche.</p>
+                        <div class="produto-footer">
+                            <span class="produto-preco">R$28,90</span>
+                            <button class="btn btn-card">
+                                <i class="fas fa-shopping-bag"></i>
+                                Adicionar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 4: Batata Vulcânica -->
+                <div class="produto-card">
+                    <div class="produto-badge">Favorito</div>
+                    <div class="produto-image">
+                        <img src="8_Easy_Loaded_Bacon_Cheese_Fries.png" alt="Batata Vulcânica">
+                    </div>
+                    <div class="produto-info">
+                        <h3 class="produto-nome">Batata Vulcânica</h3>
+                        <p class="produto-desc">Batatas fritas crocantes cobertas com cheddar derretido, bacon em cubos, jalapeños e molho ranch especial.</p>
+                        <div class="produto-footer">
+                            <span class="produto-preco">R$24,90</span>
+                            <button class="btn btn-card">
+                                <i class="fas fa-shopping-bag"></i>
+                                Adicionar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 5: Milkshake Oreo -->
+                <div class="produto-card">
+                    <div class="produto-image">
+                        <img src="2_3_300_Cookies_And_Cream_Milkshake.png" alt="Milkshake Oreo">
+                    </div>
+                    <div class="produto-info">
+                        <h3 class="produto-nome">Milkshake Oreo</h3>
+                        <p class="produto-desc">Milkshake cremoso de baunilha com pedaços de Oreo, chantilly artesanal, calda de chocolate e uma mini Oreo no topo.</p>
+                        <div class="produto-footer">
+                            <span class="produto-preco">R$18,90</span>
+                            <button class="btn btn-card">
+                                <i class="fas fa-shopping-bag"></i>
+                                Adicionar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Promoções -->
+    <section id="promocoes" class="promocoes">
+        <div class="container">
+            <div class="promo-banner">
+                <div class="promo-content">
+                    <div class="promo-badge">
+                        <i class="fas fa-bolt"></i>
+                        <span>Oferta Relâmpago</span>
+                    </div>
+                    <h2 class="promo-title">
+                        <span class="promo-percent">30%</span>
+                        <span class="promo-off">OFF</span>
+                    </h2>
+                    <p class="promo-desc">Em todos os combos Smash Fury. Aproveite agora e experimente o sabor que está revolucionando a cidade!</p>
+                    <div class="promo-counter">
+                        <div class="counter-item">
+                            <span class="counter-number" id="hours">04</span>
+                            <span class="counter-label">Horas</span>
+                        </div>
+                        <div class="counter-separator">:</div>
+                        <div class="counter-item">
+                            <span class="counter-number" id="minutes">32</span>
+                            <span class="counter-label">Minutos</span>
+                        </div>
+                        <div class="counter-separator">:</div>
+                        <div class="counter-item">
+                            <span class="counter-number" id="seconds">15</span>
+                            <span class="counter-label">Segundos</span>
+                        </div>
+                    </div>
+                    <a href="#cardapio" class="btn btn-primary btn-promo">
+                        <i class="fas fa-fire"></i>
+                        Aproveitar Agora
+                    </a>
+                </div>
+                <div class="promo-image">
+                    <img src="4_49_788_Burger_On_Dark_Background.png" alt="Promoção Smash Fury">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <div class="sobre-grid">
+                <div class="sobre-image">
+                    <div class="sobre-image-wrapper">
+                        <img src="4_Studio_Danel_creates_modern_OMG_Burger.png" alt="Interior Smash Fury Burgers">
+                        <div class="sobre-experience">
+                            <span class="exp-number">5+</span>
+                            <span class="exp-text">Anos de<br>Experiência</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="sobre-content">
+                    <span class="section-tag">Nossa História</span>
+                    <h2 class="section-title">A Paixão pelo <span class="highlight">Sabor Perfeito</span></h2>
+                    <p class="sobre-text">
+                        Tudo começou em 2019, quando dois amigos apaixonados por hambúrgueres decidiram criar algo diferente. 
+                        Não queríamos apenas mais uma hamburgueria — queríamos revolucionar o conceito de fast food premium no Brasil.
+                    </p>
+                    <p class="sobre-text">
+                        Cada receita foi testada centenas de vezes até atingir a perfeição. Selecionamos os melhores 
+                        fornecedores de carne angus, desenvolvemos pães brioche exclusivos e criamos molhos secretos 
+                        que você não encontra em lugar nenhum.
+                    </p>
+                    <div class="sobre-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Ingredientes Frescos</h4>
+                                <p>Entrega diária de produtos selecionados</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-fire-alt"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Preparo na Hora</h4>
+                                <p>Cada pedido feito no momento certo</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Qualidade Premium</h4>
+                                <p>Carne 100% angus certificada</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Depoimentos -->
+    <section id="depoimentos" class="depoimentos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Depoimentos</span>
+                <h2 class="section-title">O que nossos <span class="highlight">Clientes</span> dizem</h2>
+            </div>
+            <div class="depoimentos-grid">
+                <div class="depoimento-card">
+                    <div class="depoimento-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="depoimento-text">"O Smash Bacon é simplesmente o melhor hambúrguer que já comi na vida. A carne é suculenta, o bacon é crocante e o molho especial é de outro mundo. Virei cliente fiel!"</p>
+                    <div class="depoimento-author">
+                        <img src="3_Happy_Customer_Eating_A_Burger_And.png" alt="Carlos Mendes" class="depoimento-avatar">
+                        <div class="depoimento-info">
+                            <h4>Carlos Mendes</h4>
+                            <span>Cliente desde 2021</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="depoimento-card featured">
+                    <div class="depoimento-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="depoimento-text">"Minha família pede toda semana! A Batata Vulcânica é um espetáculo à parte e o delivery chega sempre quentinho. Atendimento impecável e comida de primeira."</p>
+                    <div class="depoimento-author">
+                        <img src="6_1_1_Friend_eating_burgers_Shutterstoc.png" alt="Ana e Pedro" class="depoimento-avatar">
+                        <div class="depoimento-info">
+                            <h4>Ana e Pedro</h4>
+                            <span>Clientes desde 2022</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="depoimento-card">
+                    <div class="depoimento-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="depoimento-text">"Trabalho perto e almoço aqui pelo menos 3 vezes por semana. O Double Fury é absurdamente bom e o preço é justo pela qualidade. Recomendo de olhos fechados!"</p>
+                    <div class="depoimento-author">
+                        <div class="depoimento-avatar avatar-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="depoimento-info">
+                            <h4>Bruno Silva</h4>
+                            <span>Cliente desde 2023</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Delivery -->
+    <section id="delivery" class="delivery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Delivery</span>
+                <h2 class="section-title">Peça pelo seu <span class="highlight">App Favorito</span></h2>
+                <p class="section-desc">Receba o sabor Smash Fury no conforto da sua casa. Entrega rápida e sempre quentinha!</p>
+            </div>
+
+            <div class="delivery-content">
+                <div class="delivery-apps">
+                    <a href="#" class="delivery-app">
+                        <div class="app-icon app-ifood">
+                            <i class="fas fa-motorcycle"></i>
+                        </div>
+                        <div class="app-info">
+                            <h4>iFood</h4>
+                            <span>Entrega em 25min</span>
+                        </div>
+                        <i class="fas fa-arrow-right app-arrow"></i>
+                    </a>
+                    <a href="#" class="delivery-app">
+                        <div class="app-icon app-uber">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <div class="app-info">
+                            <h4>Uber Eats</h4>
+                            <span>Entrega em 30min</span>
+                        </div>
+                        <i class="fas fa-arrow-right app-arrow"></i>
+                    </a>
+                    <a href="#" class="delivery-app">
+                        <div class="app-icon app-rappi">
+                            <i class="fas fa-bicycle"></i>
+                        </div>
+                        <div class="app-info">
+                            <h4>Rappi</h4>
+                            <span>Entrega em 28min</span>
+                        </div>
+                        <i class="fas fa-arrow-right app-arrow"></i>
+                    </a>
+                </div>
+
+                <div class="delivery-map">
+                    <div class="map-container">
+                        <div class="map-placeholder">
+                            <i class="fas fa-map-marked-alt"></i>
+                            <h4>Área de Entrega</h4>
+                            <p>Atendemos toda a região central e bairros vizinhos com entrega rápida e segura.</p>
+                            <div class="map-radius">
+                                <div class="radius-circle"></div>
+                                <span class="radius-text">Raio de 8km</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="delivery-info">
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Tempo Médio</h4>
+                                <p>25 a 35 minutos</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <h4>Embalagem Térmica</h4>
+                                <p>Seu pedido chega quentinho</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-truck"></i>
+                            <div>
+                                <h4>Frete Grátis</h4>
+                                <p>Em pedidos acima de R$ 60</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contato</span>
+                <h2 class="section-title">Fale com a <span class="highlight">Furia</span></h2>
+            </div>
+            <div class="contato-grid">
+                <div class="contato-info">
+                    <div class="contato-item">
+                        <div class="contato-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contato-text">
+                            <h4>Endereço</h4>
+                            <p>Av. Paulista, 1500 - Bela Vista<br>São Paulo - SP, 01310-100</p>
+                        </div>
+                    </div>
+                    <div class="contato-item">
+                        <div class="contato-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contato-text">
+                            <h4>Telefone</h4>
+                            <p>(11) 99999-8888<br>(11) 3333-4444</p>
+                        </div>
+                    </div>
+                    <div class="contato-item">
+                        <div class="contato-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contato-text">
+                            <h4>E-mail</h4>
+                            <p>contato@smashfury.com.br<br>pedidos@smashfury.com.br</p>
+                        </div>
+                    </div>
+                    <div class="contato-item">
+                        <div class="contato-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contato-text">
+                            <h4>Horário de Funcionamento</h4>
+                            <p>Seg a Sex: 11h às 23h<br>Sáb e Dom: 11h às 00h</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contato-form-wrapper">
+                    <form class="contato-form" id="contato-form">
+                        <div class="form-group">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefone">Telefone</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999">
+                        </div>
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Como podemos ajudar?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-form">
+                            <i class="fas fa-paper-plane"></i>
+                            Enviar Mensagem
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#inicio" class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-main">Smash Fury</span>
+                            <span class="logo-sub">Burgers</span>
+                        </div>
+                    </a>
+                    <p class="footer-desc">O sabor que explode na primeira mordida. Fast food premium com ingredientes selecionados e preparo artesanal.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#cardapio">Cardápio</a></li>
+                        <li><a href="#promocoes">Promoções</a></li>
+                        <li><a href="#sobre">Sobre Nós</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Horário</h4>
+                    <ul>
+                        <li>Segunda - Sexta: 11h às 23h</li>
+                        <li>Sábado: 11h às 00h</li>
+                        <li>Domingo: 11h às 00h</li>
+                        <li>Feriados: 12h às 22h</li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Av. Paulista, 1500</li>
+                        <li><i class="fas fa-phone"></i> (11) 99999-8888</li>
+                        <li><i class="fas fa-envelope"></i> contato@smashfury.com.br</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Smash Fury Burgers. Todos os direitos reservados.</p>
+                <div class="footer-legal">
+                    <a href="#">Política de Privacidade</a>
+                    <span>|</span>
+                    <a href="#">Termos de Uso</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
